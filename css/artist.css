@@ -1,0 +1,13 @@
+img {
+  width: 250px;
+  height: 300px;
+  object-fit: cover;
+  background-size: cover;
+      filter: 
+    brightness(60%)
+    contrast(120%)
+    hue-rotate(10deg)
+    saturate(150%);
+ box-shadow: 10px 5px 5px rgba(0,0,0,0.2);
+}
+

@@ -1,0 +1,76 @@
+@import "colors.css";
+
+/* Masonry container with CSS columns */
+.masonry {
+  column-count: 4; /* Number of columns, change as needed */
+  column-gap: 20px; /* Space between columns */
+  padding: 20px;
+}
+
+/* Make each card block display as inline-block for proper flow */
+.masonry .card {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 20px;
+  /* Optional: add box-shadow or other styles for better look */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Optional: make images responsive within cards */
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 1200px) {
+  .masonry {
+    column-count: 3;
+  }
+}
+@media (max-width: 768px) {
+  .masonry {
+    column-count: 2;
+  }
+}
+@media (max-width: 576px) {
+  .masonry {
+    column-count: 1;
+  }
+}
+
+.hover-shadow {
+  transition: box-shadow 0.3s ease;
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+  background-color: var(--base);
+}
+
+.price-badge {
+  font-size: 1.1em;
+  background-color: var(--teal);
+  color: var(--base);
+}
+
+.status-badge {
+  font-size: 0.9em;
+  background-color: var(--blue);
+  color: var(--base);
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .card-img-top {
+    height: 200px;
+  }
+}

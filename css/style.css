@@ -1,0 +1,78 @@
+/* css/style.css */
+@import "colors.css";
+
+body {
+  font-family: "Arial", sans-serif;
+  margin: 0;
+  padding: 20px;
+  color: var(--text);
+  background-color: var(--crust);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: var(--mantle);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.gap {
+  margin: 1% auto;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  margin: 0px;
+  padding: 0px;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.nav-link {
+  color: #333;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: var(--primary-color);
+}
+
+/* Bootstrap overrides */
+.navbar-light {
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn {
+  border: none;
+  border-radius: 4px;
+  color: var(--text);
+  font-weight: 600;
+  transition: background-color 0.2s;
+  margin: 0px;
+  padding: 0px;
+}
+
+.btn:hover {
+  color: var(--mauve);
+}
+
+.btn-outline-danger {
+  margin: 2px;
+  padding: 10px;
+}
+
+.btn-outline-danger:hover {
+  background-color: var(--red);
+  color: var(--crust);
+  /* border: solid 2px var(--red); */
+}
+
+.py-3 {
+  background-color: var(--crust);
+}
